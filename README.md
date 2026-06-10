@@ -120,4 +120,4 @@ The CNN does **not** focus on the subject itself. Grad-CAM heatmaps reveal that 
 
 **Jaykumar Bhagwan Chaudhari**  
 B.Tech Information Technology, SVKM's Institute of Technology, Dhule  
-XtraGrad Internship Major Project — June 2025
+Internship Major Project — June 2026
