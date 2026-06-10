@@ -1,0 +1,9 @@
+venv2/
+__pycache__/
+*.pyc
+.env
+src/__pycache__/
+src/models/
+src/outputs/
+outputs/
+*.log
